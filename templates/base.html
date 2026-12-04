@@ -24,7 +24,7 @@
     <a href="{{ url_for('inventory.alerts') }}" {% if request.endpoint == 'inventory.alerts' %}aria-current="page"{% endif %}>Ver alertas</a>
   </nav>
   {% endif %}
-  <main id="conteudo" class="container">
+  <main id="conteudo" class="container" tabindex="-1">
     {% with messages = get_flashed_messages(with_categories=true) %}
       {% if messages %}
         <div class="messages" role="status" aria-live="polite">
